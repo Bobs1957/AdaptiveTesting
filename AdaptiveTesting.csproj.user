@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Admin\AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Admin\AlgorithmSettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Admin\InputBoxForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Student\StudentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Student\TestReviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Student\TestSessionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\AssignTestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\QuestionEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\QuestionsManagerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\TestEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\TestStatisticsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Techer\TeacherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="src\forms\Admin\UserEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,137 @@
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.exe
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.deps.json
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.runtimeconfig.json
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.pdb
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\System.Threading.RateLimiting.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.AssemblyReference.cache
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.Form1.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.GenerateResource.cache
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.GeneratedMSBuildEditorConfig.editorconfig
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AssemblyInfoInputs.cache
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AssemblyInfo.cs
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.CoreCompileInputs.cache
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\Adaptive.B6894616.Up2Date
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.dll
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\refint\AdaptiveTesting.dll
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.pdb
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.genruntimeconfig.cache
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\ref\AdaptiveTesting.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\reh\VS_projects\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.LoginForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.MainForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.QuestionEditForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.StudentForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AdminForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.InputBoxForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.TeacherSubjectsForm.resources
+D:\reh\VS_projects\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.TeacherForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.exe
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.deps.json
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.runtimeconfig.json
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.pdb
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\System.Threading.RateLimiting.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.AssemblyReference.cache
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.Form1.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AdminForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.InputBoxForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.TeacherSubjectsForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.LoginForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.MainForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.StudentForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.QuestionEditForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.TeacherForm.resources
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.GenerateResource.cache
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AssemblyInfoInputs.cache
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.AssemblyInfo.cs
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.csproj.CoreCompileInputs.cache
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\Adaptive.B6894616.Up2Date
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\refint\AdaptiveTesting.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.pdb
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\AdaptiveTesting.genruntimeconfig.cache
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\obj\Debug\net8.0-windows\ref\AdaptiveTesting.dll
+C:\Users\kotka\OneDrive\Рабочий стол\AdaptiveTesting\bin\Debug\net8.0-windows\AdaptiveTesting.runtimeconfig.dev.json
